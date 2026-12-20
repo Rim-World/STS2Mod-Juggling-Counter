@@ -12,7 +12,7 @@ A Slay the Spire 2 mod that shows the number of Attack cards played this turn at
 | 最低游戏版本 | 0.107.0 |
 | 依赖 | 无 |
 | 是否影响玩法 | 否（纯显示增强） |
-| 开源地址 | https://github.com/Rim-World/STS2Mod-Juggling-Counter |
+| 仓库地址 | https://github.com/Rim-World/STS2Mod-Juggling-Counter |
 
 ## 功能
 
@@ -53,7 +53,7 @@ STS2Mod-杂耍计数/
 ├── README.md          本文件
 ├── CHANGELOG.md       Keep a Changelog 单文件更新日志
 ├── .gitignore
-├── LICENSE            MIT
+├── LICENSE            MITNC-1.0（MIT + No Claude）
 ├── 1.ADR/             架构决策记录（ADR.md 为索引）
 ├── 2.PLANS/           施工计划（PLANS.md 为索引）
 ├── 3.DOCS/            调研与报告（DOCS.md 为索引）
@@ -93,4 +93,4 @@ STS2Mod-杂耍计数/
 
 ## 许可
 
-MIT，见 [LICENSE](LICENSE)。
+本项目原创代码与文档采用 [MITNC-1.0（MIT + No Claude）](https://github.com/the-shop/mitnc) 许可，许可证全文见 [LICENSE](LICENSE)。该许可基于 MIT 风格条款，排除了 Anthropic, PBC 及其关联方，并要求衍生作品保留相同的排除条款；它是源码可用许可，不是 OSI 认可的开源许可。
